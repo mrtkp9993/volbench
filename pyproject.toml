@@ -1,0 +1,15 @@
+[project]
+name = "volbench"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "jinja2>=3.1.6",
+    "pip>=25.3",
+    "plotly>=6.5.0",
+    "plotnine>=0.15.2",
+    "shiny>=1.5.1",
+    "yfinance>=0.2.66",
+]
