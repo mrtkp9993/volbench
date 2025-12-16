@@ -10,6 +10,7 @@ dependencies = [
     "pip>=25.3",
     "plotly>=6.5.0",
     "plotnine>=0.15.2",
+    "scikit-learn>=1.8.0",
     "shiny>=1.5.1",
     "yfinance>=0.2.66",
 ]
